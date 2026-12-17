@@ -1,0 +1,18 @@
+{
+  "name": "ai-file-converter",
+  "displayName": "AI File Converter - Convert data and documents cleanly across Markdown, CSV, JSON, YAML, HTML, and SQL | Chuyển đổi chuẩn xác định dạng tệp và dữ liệu giữ nguyên cấu trúc",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/ai-file-converter",
+  "homepage": "https://github.com/vbc-official/ai-file-converter",
+  "description": "Convert data and documents cleanly across Markdown, CSV, JSON, YAML, HTML, and SQL. Chuyển đổi chuẩn xác định dạng tệp và dữ liệu giữ nguyên cấu trúc. Target: Developers, Analysts, Office Staff / Lập trình viên, Văn phòng.",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Data format migration (Chuyển đổi định dạng dữ liệu):",
+    "Transform JSON or YAML payloads into flat CSV tables",
+    "Convert CSV spreadsheets into typed JSON arrays, YAML configs, or SQL INSERT statements"
+  ]
+}
