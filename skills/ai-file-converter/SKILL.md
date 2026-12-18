@@ -1,7 +1,7 @@
 ---
 name: ai-file-converter
 description: >-
-  Use when applying AI File Converter: Convert data and documents cleanly across Markdown, CSV, JSON, YAML, HTML, and SQL. Chuyển đổi chuẩn xác định dạng tệp và dữ liệu giữ nguyên cấu trúc.
+  Use when you need to convert data and documents cleanly across Markdown, CSV, JSON, YAML, HTML, and SQL | Kích hoạt khi cần chuyển đổi chuẩn xác định dạng tệp và dữ liệu giữ nguyên cấu trúc.
 ---
 
 # AI File Converter
