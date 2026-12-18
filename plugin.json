@@ -7,7 +7,7 @@
     "url": "https://github.com/vbc-official"
   },
   "repository": "https://github.com/vbc-official/ai-file-converter",
-  "homepage": "https://github.com/vbc-official/ai-file-converter",
+  "homepage": "https://github.com/vbc-official",
   "description": "Convert data and documents cleanly across Markdown, CSV, JSON, YAML, HTML, and SQL. Chuyển đổi chuẩn xác định dạng tệp và dữ liệu giữ nguyên cấu trúc. Target: Developers, Analysts, Office Staff / Lập trình viên, Văn phòng.",
   "logo": "assets/icon.svg",
   "suggestedPrompts": [
